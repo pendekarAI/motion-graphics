@@ -1,0 +1,19 @@
+{
+  "name": "motion-graphics-by-megabagus-v3",
+  "description": "Ubah topik dan voiceover menjadi video motion graphics MP4 sampai 20 menit: mode Explainer dan mode Reels Karakter, berbahasa Indonesia.",
+  "version": "3.0.0",
+  "author": {
+    "name": "Mega Bagus Herlambang (megabagus)",
+    "url": "https://github.com/pendekarAI"
+  },
+  "homepage": "https://github.com/pendekarAI/motion-graphics",
+  "repository": "https://github.com/pendekarAI/motion-graphics",
+  "license": "PolyForm-Noncommercial-1.0.0 AND CC-BY-NC-4.0",
+  "keywords": [
+    "motion-graphics",
+    "video",
+    "reels",
+    "explainer",
+    "indonesia"
+  ]
+}

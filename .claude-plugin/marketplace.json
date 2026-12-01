@@ -1,0 +1,17 @@
+{
+  "name": "megabagus-motion-graphics",
+  "owner": {
+    "name": "Mega Bagus Herlambang (megabagus)",
+    "url": "https://github.com/pendekarAI"
+  },
+  "metadata": {
+    "description": "Skill Claude dari megabagus: Motion Graphics, video MP4 dari topik dan voiceover."
+  },
+  "plugins": [
+    {
+      "name": "motion-graphics-by-megabagus-v3",
+      "source": "./plugin",
+      "description": "Ubah topik dan voiceover menjadi video motion graphics MP4 sampai 20 menit: mode Explainer dan mode Reels Karakter, berbahasa Indonesia."
+    }
+  ]
+}
