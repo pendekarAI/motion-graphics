@@ -36,7 +36,7 @@ claude plugin marketplace add pendekarAI/motion-graphics
 claude plugin install motion-graphics-by-megabagus-v3@megabagus-motion-graphics
 ```
 
-Selama repo ini privat, hanya akun GitHub yang diberi akses yang bisa memasangnya.
+Repo ini publik, jadi siapa pun bisa langsung memasangnya tanpa perlu diberi akses GitHub terlebih dulu.
 
 ### Update atau uninstall
 
